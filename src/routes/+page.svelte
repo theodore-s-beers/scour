@@ -147,7 +147,8 @@
     onpaste={handlePaste}
     rows="8"
     class="w-full rounded border border-gray-300 bg-gray-50 p-2"
-    id="orig-text-input"></textarea>
+    id="orig-text-input"
+  ></textarea>
 </div>
 
 <div class="mb-3 flex text-lg text-gray-50 md:text-base">
@@ -157,8 +158,10 @@
         origTextInput = "";
         setInput();
       }}
-      class="cursor-pointer rounded bg-blue-600 px-2 py-1">Clear</button
+      class="cursor-pointer rounded bg-blue-600 px-2 py-1"
     >
+      Clear
+    </button>
   </div>
 
   <div>
@@ -167,8 +170,10 @@
         origTextInput = cleanTextOutput;
         setInput();
       }}
-      class="cursor-pointer rounded bg-teal-700 px-2 py-1">Cycle</button
+      class="cursor-pointer rounded bg-teal-700 px-2 py-1"
     >
+      Cycle
+    </button>
   </div>
 </div>
 
@@ -180,13 +185,14 @@
     autocomplete="off"
     rows="8"
     class="w-full rounded border border-gray-300 bg-gray-50 p-2"
-    id="clean-text-output"></textarea>
+    id="clean-text-output"
+  ></textarea>
 </div>
 
 <div class="mb-2 flex items-center gap-3 text-lg md:text-base">
-  <button onclick={handleCopy} class="cursor-pointer rounded bg-blue-600 px-2 py-1 text-gray-50"
-    >Copy</button
-  >
+  <button onclick={handleCopy} class="cursor-pointer rounded bg-blue-600 px-2 py-1 text-gray-50">
+    Copy
+  </button>
   <span role="status">
     {#if copyStatus === "copying"}
       Copying…
@@ -202,22 +208,22 @@
 
 <div class="flex flex-wrap">
   <div class="mr-4 flex items-baseline space-x-2">
-    <span>Characters:</span><span class="font-mono text-lg text-pink-600"
-      >{String(cleanTextOutput.length)}</span
-    >
+    <span>Characters:</span><span class="font-mono text-lg text-pink-600">
+      {String(cleanTextOutput.length)}
+    </span>
   </div>
 
   <div class="mr-4 flex items-baseline space-x-2">
-    <span>Words:</span><span class="font-mono text-lg text-pink-600"
-      >{cleanTextOutput.length === 0
+    <span>Words:</span><span class="font-mono text-lg text-pink-600">
+      {cleanTextOutput.length === 0
         ? "0"
-        : String(cleanTextOutput.replace(/\s{2,}/g, " ").split(/\s/g).length)}</span
-    >
+        : String(cleanTextOutput.replace(/\s{2,}/g, " ").split(/\s/g).length)}
+    </span>
   </div>
 
   <div class="flex items-baseline space-x-2">
-    <span>Paragraphs:</span><span class="font-mono text-lg text-pink-600"
-      >{cleanTextOutput.length === 0 ? "0" : String(cleanTextOutput.split("\n\n").length)}</span
-    >
+    <span>Paragraphs:</span><span class="font-mono text-lg text-pink-600">
+      {cleanTextOutput.length === 0 ? "0" : String(cleanTextOutput.split("\n\n").length)}
+    </span>
   </div>
 </div>

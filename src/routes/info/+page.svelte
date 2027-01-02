@@ -28,12 +28,15 @@
     for the cleaned output text.
   </p>
   <p>
-    User input is persisted to browser <a
+    User input is persisted to browser
+    <a
       href="https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage"
       target="_blank"
       rel="noreferrer"
-      class="text-blue-600 hover:underline">localStorage</a
-    >. Don’t worry—there’s no back end.
+      class="text-blue-600 hover:underline"
+    >
+      localStorage
+    </a>. Don’t worry—there’s no back end.
   </p>
   <p>
     Other features may be added over time, as they occur to me. In any case, the source files are
@@ -53,8 +56,8 @@
 <hr class="mt-4 mb-2" />
 
 <p>
-  A plague year diversion of <a
-    href="https://www.theobeers.com/"
-    class="text-blue-600 hover:underline">Theo Beers</a
-  ><br /><em>Last updated 28 Jan. 2025</em>
+  A plague year diversion of
+  <a href="https://www.theobeers.com/" class="text-blue-600 hover:underline">
+    Theo Beers
+  </a><br /><em>Last updated 28 Jan. 2025</em>
 </p>
